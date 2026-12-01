@@ -1,0 +1,10 @@
+java: Oracle Corporation 21
+os: Windows 11 10.0 amd64
+processors: 8
+
+mode              runs   median_ms     q1_ms     q3_ms    min_ms    max_ms  validations
+without-aspects     30        2261      2230      2283      2185      2891          12
+with-aspects        30       12655     12424     13322     12165     15571          75
+
+difference of the medians: 10394 ms (5.6 times the run without aspects)
+validations added by the aspects: 63, on average 165 ms per annotated operation

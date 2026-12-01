@@ -1,0 +1,5 @@
+model,copies,objects,xmi_kb,violations,validation_median_ms,validation_min_ms,validation_max_ms,cycle_median_ms,cycle_min_ms,cycle_max_ms,heap_mb,reps
+bank.xmi,1,154,20.7,0,133.3,128.9,141.7,144.7,138.6,150.7,37,10
+hospital.xmi,1,65,7.5,0,28.2,27.7,29.5,32.7,31.4,35.5,38,10
+bisisGDPRCompliance.xmi,1,31,3.2,0,5.6,5.5,7.6,9.0,8.8,10.2,38,10
+witness.xmi,1,159,18.6,0,132.3,127.9,135.2,140.7,138.1,143.1,38,10

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="ASCII"?>
+<privacyModel:PrivacyPolicy xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:privacyModel="http://privacymodel" name="Bank example">
+  <locations name="USA" type="Country" subLocations="//@locations.1" legalAgeLimit="21"/>
+  <locations name="NYC" type="Region" legalAgeLimit="21"/>
+  <defaultProtectionControls>OriginalData</defaultProtectionControls>
+  <configurationManager>
+    <dataSources>PubliclyAccessibleSources</dataSources>
+    <dataSources>Identity document</dataSources>
+    <dataSources>Internal</dataSources>
+    <dataSources>Credit bureau</dataSources>
+    <protectionControlMethods>OriginalData</protectionControlMethods>
+    <protectionControlMethods>Pseudonymisation</protectionControlMethods>
+    <protectionControlMethods>Encryption</protectionControlMethods>
+  </configurationManager>
+  <allDatas name="name"/>
+  <allDatas name="account number"/>
+  <allDatas name="identity number" type="Biometric"/>
+  <allDatas name="email"/>
+  <allDatas name="credit history"/>
+  <privacyPolicyHelper/>
+  <allSharedPrivacyData name="name" privacydata="//@allDatas.0" dataSource="Identity document">
+    <additionalProtectionControls>Encryption</additionalProtectionControls>
+  </allSharedPrivacyData>
+  <allSharedPrivacyData name="account number" privacydata="//@allDatas.1"/>
+  <allSharedPrivacyData name="identity number" privacydata="//@allDatas.2" dataSource="Identity document">
+    <additionalProtectionControls>Encryption</additionalProtectionControls>
+  </allSharedPrivacyData>
+  <allSharedPrivacyData name="email" privacydata="//@allDatas.3"/>
+  <allSharedPrivacyData name="credit history" privacydata="//@allDatas.4" origin="ThirdParty" dataSource="Credit bureau"/>
+</privacyModel:PrivacyPolicy>

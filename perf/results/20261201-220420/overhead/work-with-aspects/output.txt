@@ -1,0 +1,268 @@
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@144e36ae{model/bankTest.xmi#/}
+Validation failed with errors:
+The required feature 'name' of 'privacyModel.impl.PrivacyPolicyImpl@144e36ae{model/bankTest.xmi#/}' must be set
+The required feature 'owner' of 'privacyModel.impl.PrivacyPolicyImpl@144e36ae{model/bankTest.xmi#/}' must be set
+The 'OwnerShouldHaveDefinedInhabits' constraint is violated on 'privacyModel.impl.PrivacyPolicyImpl@144e36ae{model/bankTest.xmi#/}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@403b7be3{model/bankTest.xmi#/}
+Validation failed with errors:
+The required feature 'owner' of 'privacyModel.impl.PrivacyPolicyImpl@403b7be3{model/bankTest.xmi#/}' must be set
+The 'OwnerShouldHaveDefinedInhabits' constraint is violated on 'privacyModel.impl.PrivacyPolicyImpl@403b7be3{model/bankTest.xmi#/}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@5fb58f15{model/bankTest.xmi#/}
+Validation failed with errors:
+The required feature 'owner' of 'privacyModel.impl.PrivacyPolicyImpl@5fb58f15{model/bankTest.xmi#/}' must be set
+The 'OwnerShouldHaveDefinedInhabits' constraint is violated on 'privacyModel.impl.PrivacyPolicyImpl@5fb58f15{model/bankTest.xmi#/}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@67201eeb{model/bankTest.xmi#/}
+Validation failed with errors:
+The required feature 'owner' of 'privacyModel.impl.PrivacyPolicyImpl@67201eeb{model/bankTest.xmi#/}' must be set
+The 'OwnerShouldHaveDefinedInhabits' constraint is violated on 'privacyModel.impl.PrivacyPolicyImpl@67201eeb{model/bankTest.xmi#/}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@495a9305{model/bankTest.xmi#/}
+Validation failed with errors:
+The required feature 'owner' of 'privacyModel.impl.PrivacyPolicyImpl@495a9305{model/bankTest.xmi#/}' must be set
+The 'OwnerShouldHaveDefinedInhabits' constraint is violated on 'privacyModel.impl.PrivacyPolicyImpl@495a9305{model/bankTest.xmi#/}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@5edd2170{model/bankTest.xmi#/}
+Validation failed with errors:
+The required feature 'owner' of 'privacyModel.impl.PrivacyPolicyImpl@5edd2170{model/bankTest.xmi#/}' must be set
+The 'OwnerShouldHaveDefinedInhabits' constraint is violated on 'privacyModel.impl.PrivacyPolicyImpl@5edd2170{model/bankTest.xmi#/}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@77b0ff24{model/bankTest.xmi#/}
+Validation failed with errors:
+The required feature 'owner' of 'privacyModel.impl.PrivacyPolicyImpl@77b0ff24{model/bankTest.xmi#/}' must be set
+The 'OwnerShouldHaveDefinedInhabits' constraint is violated on 'privacyModel.impl.PrivacyPolicyImpl@77b0ff24{model/bankTest.xmi#/}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@408a0e92{model/bankTest.xmi#/}
+Validation failed with errors:
+The required feature 'owner' of 'privacyModel.impl.PrivacyPolicyImpl@408a0e92{model/bankTest.xmi#/}' must be set
+The 'OwnerShouldHaveDefinedInhabits' constraint is violated on 'privacyModel.impl.PrivacyPolicyImpl@408a0e92{model/bankTest.xmi#/}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@8d5b303{model/bankTest.xmi#/}
+Validation failed with errors:
+The required feature 'owner' of 'privacyModel.impl.PrivacyPolicyImpl@8d5b303{model/bankTest.xmi#/}' must be set
+The 'OwnerShouldHaveDefinedInhabits' constraint is violated on 'privacyModel.impl.PrivacyPolicyImpl@8d5b303{model/bankTest.xmi#/}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@14a488ed{model/bankTest.xmi#/}
+Validation failed with errors:
+The required feature 'owner' of 'privacyModel.impl.PrivacyPolicyImpl@14a488ed{model/bankTest.xmi#/}' must be set
+The 'OwnerShouldHaveDefinedInhabits' constraint is violated on 'privacyModel.impl.PrivacyPolicyImpl@14a488ed{model/bankTest.xmi#/}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@5efa05f9{model/bankTest.xmi#/}
+Validation failed with errors:
+The required feature 'owner' of 'privacyModel.impl.PrivacyPolicyImpl@5efa05f9{model/bankTest.xmi#/}' must be set
+The 'OwnerShouldHaveDefinedInhabits' constraint is violated on 'privacyModel.impl.PrivacyPolicyImpl@5efa05f9{model/bankTest.xmi#/}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@6015c745{model/bankTest.xmi#/}
+Validation failed with errors:
+The required feature 'owner' of 'privacyModel.impl.PrivacyPolicyImpl@6015c745{model/bankTest.xmi#/}' must be set
+The 'OwnerShouldHaveDefinedInhabits' constraint is violated on 'privacyModel.impl.PrivacyPolicyImpl@6015c745{model/bankTest.xmi#/}'
+Property region should be instatiate
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@4daee083{model/bankTest.xmi#/}
+Validation failed with errors:
+The required feature 'owner' of 'privacyModel.impl.PrivacyPolicyImpl@4daee083{model/bankTest.xmi#/}' must be set
+The 'OwnerShouldHaveDefinedInhabits' constraint is violated on 'privacyModel.impl.PrivacyPolicyImpl@4daee083{model/bankTest.xmi#/}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@410c1f44{model/bankTest.xmi#/}
+Validation failed with errors:
+The required feature 'owner' of 'privacyModel.impl.PrivacyPolicyImpl@410c1f44{model/bankTest.xmi#/}' must be set
+The 'OwnerShouldHaveDefinedInhabits' constraint is violated on 'privacyModel.impl.PrivacyPolicyImpl@410c1f44{model/bankTest.xmi#/}'
+Property region should be instatiate
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@f714749{model/bankTest.xmi#/}
+Validation failed with errors:
+The required feature 'owner' of 'privacyModel.impl.PrivacyPolicyImpl@f714749{model/bankTest.xmi#/}' must be set
+The 'OwnerShouldHaveDefinedInhabits' constraint is violated on 'privacyModel.impl.PrivacyPolicyImpl@f714749{model/bankTest.xmi#/}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@3ac2772d{model/bankTest.xmi#/}
+Validation failed with errors:
+The required feature 'owner' of 'privacyModel.impl.PrivacyPolicyImpl@3ac2772d{model/bankTest.xmi#/}' must be set
+The 'OwnerShouldHaveDefinedInhabits' constraint is violated on 'privacyModel.impl.PrivacyPolicyImpl@3ac2772d{model/bankTest.xmi#/}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@15db4dc{model/bankTest.xmi#/}
+Validation failed with errors:
+The required feature 'owner' of 'privacyModel.impl.PrivacyPolicyImpl@15db4dc{model/bankTest.xmi#/}' must be set
+The 'OwnerShouldHaveDefinedInhabits' constraint is violated on 'privacyModel.impl.PrivacyPolicyImpl@15db4dc{model/bankTest.xmi#/}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@304e83a{model/bankTest.xmi#/}
+Validation failed with errors:
+The required feature 'owner' of 'privacyModel.impl.PrivacyPolicyImpl@304e83a{model/bankTest.xmi#/}' must be set
+The 'OwnerShouldHaveDefinedInhabits' constraint is violated on 'privacyModel.impl.PrivacyPolicyImpl@304e83a{model/bankTest.xmi#/}'
+An exception occurred while delegating evaluation of the 'JuvenileShouldHaveResponsiblePerson' constraint on 'privacyModel.impl.PrincipalImpl@20894afb{model/bankTest.xmi#//@allPrincipals.1}': org.eclipse.ocl.pivot.internal.delegate.OCLDelegateException: The 'Principal::JuvenileShouldHaveResponsiblePerson' constraint result is invalid for 'PrivacyPolicy::Principal'
+ - Null source for 'http://privacymodel'::Principal::inhabits
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@297c0311{model/bankTest.xmi#/}
+Validation failed with errors:
+The required feature 'owner' of 'privacyModel.impl.PrivacyPolicyImpl@297c0311{model/bankTest.xmi#/}' must be set
+The 'OwnerShouldHaveDefinedInhabits' constraint is violated on 'privacyModel.impl.PrivacyPolicyImpl@297c0311{model/bankTest.xmi#/}'
+An exception occurred while delegating evaluation of the 'JuvenileShouldHaveResponsiblePerson' constraint on 'privacyModel.impl.PrincipalImpl@3ad142f0{model/bankTest.xmi#//@allPrincipals.1}': org.eclipse.ocl.pivot.internal.delegate.OCLDelegateException: The 'Principal::JuvenileShouldHaveResponsiblePerson' constraint result is invalid for 'PrivacyPolicy::Principal'
+ - Null source for 'http://privacymodel'::Principal::inhabits
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@52caa9d8{model/bankTest.xmi#/}
+Validation failed with errors:
+The required feature 'owner' of 'privacyModel.impl.PrivacyPolicyImpl@52caa9d8{model/bankTest.xmi#/}' must be set
+The 'OwnerShouldHaveDefinedInhabits' constraint is violated on 'privacyModel.impl.PrivacyPolicyImpl@52caa9d8{model/bankTest.xmi#/}'
+An exception occurred while delegating evaluation of the 'JuvenileShouldHaveResponsiblePerson' constraint on 'privacyModel.impl.PrincipalImpl@53e780d7{model/bankTest.xmi#//@allPrincipals.1}': org.eclipse.ocl.pivot.internal.delegate.OCLDelegateException: The 'Principal::JuvenileShouldHaveResponsiblePerson' constraint result is invalid for 'PrivacyPolicy::Principal'
+ - Null source for 'http://privacymodel'::Principal::inhabits
+An exception occurred while delegating evaluation of the 'JuvenileShouldHaveResponsiblePerson' constraint on 'privacyModel.impl.PrincipalImpl@181909f0{model/bankTest.xmi#//@allPrincipals.2}': org.eclipse.ocl.pivot.internal.delegate.OCLDelegateException: The 'Principal::JuvenileShouldHaveResponsiblePerson' constraint result is invalid for 'PrivacyPolicy::Principal'
+ - Null source for 'http://privacymodel'::Principal::inhabits
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@11a8735d{model/bankTest.xmi#/}
+Validation failed with errors:
+The required feature 'owner' of 'privacyModel.impl.PrivacyPolicyImpl@11a8735d{model/bankTest.xmi#/}' must be set
+The 'OwnerShouldHaveDefinedInhabits' constraint is violated on 'privacyModel.impl.PrivacyPolicyImpl@11a8735d{model/bankTest.xmi#/}'
+An exception occurred while delegating evaluation of the 'JuvenileShouldHaveResponsiblePerson' constraint on 'privacyModel.impl.PrincipalImpl@795d43d9{model/bankTest.xmi#//@allPrincipals.1}': org.eclipse.ocl.pivot.internal.delegate.OCLDelegateException: The 'Principal::JuvenileShouldHaveResponsiblePerson' constraint result is invalid for 'PrivacyPolicy::Principal'
+ - Null source for 'http://privacymodel'::Principal::inhabits
+An exception occurred while delegating evaluation of the 'JuvenileShouldHaveResponsiblePerson' constraint on 'privacyModel.impl.PrincipalImpl@30c96ea9{model/bankTest.xmi#//@allPrincipals.2}': org.eclipse.ocl.pivot.internal.delegate.OCLDelegateException: The 'Principal::JuvenileShouldHaveResponsiblePerson' constraint result is invalid for 'PrivacyPolicy::Principal'
+ - Null source for 'http://privacymodel'::Principal::inhabits
+Model is valid.
+Model is valid.
+Model is valid.
+Model is valid.
+Model is valid.
+Model is valid.
+Model is valid.
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@2f1841c5{model/bankTest.xmi#/}
+Validation failed with errors:
+The 'SubjectShouldBeNotifiedAboutTransferToThirdCountry' constraint is violated on 'privacyModel.impl.PolicyStatementImpl@5d7d454b{model/bankTest.xmi#//@policyStatements.2}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@2afdfcc3{model/bankTest.xmi#/}
+Validation failed with errors:
+The 'SubjectShouldBeNotifiedAboutTransferToThirdCountry' constraint is violated on 'privacyModel.impl.PolicyStatementImpl@46261779{model/bankTest.xmi#//@policyStatements.2}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@6d7e209e{model/bankTest.xmi#/}
+Validation failed with errors:
+The 'SubjectShouldBeNotifiedAboutTransferToThirdCountry' constraint is violated on 'privacyModel.impl.PolicyStatementImpl@5b49003b{model/bankTest.xmi#//@policyStatements.2}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@6b00dec8{model/bankTest.xmi#/}
+Validation failed with errors:
+The 'SubjectShouldBeNotifiedAboutTransferToThirdCountry' constraint is violated on 'privacyModel.impl.PolicyStatementImpl@21ced418{model/bankTest.xmi#//@policyStatements.2}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@4179d30b{model/bankTest.xmi#/}
+Validation failed with errors:
+The 'SubjectShouldBeNotifiedAboutTransferToThirdCountry' constraint is violated on 'privacyModel.impl.PolicyStatementImpl@1ec4fe38{model/bankTest.xmi#//@policyStatements.2}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@a0825c1{model/bankTest.xmi#/}
+Validation failed with errors:
+The 'SubjectShouldBeNotifiedAboutTransferToThirdCountry' constraint is violated on 'privacyModel.impl.PolicyStatementImpl@fc2e91{model/bankTest.xmi#//@policyStatements.2}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@245a8568{model/bankTest.xmi#/}
+Validation failed with errors:
+The 'SubjectShouldBeNotifiedAboutTransferToThirdCountry' constraint is violated on 'privacyModel.impl.PolicyStatementImpl@610f8dd8{model/bankTest.xmi#//@policyStatements.2}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@48e1928a{model/bankTest.xmi#/}
+Validation failed with errors:
+The 'SubjectShouldBeNotifiedAboutTransferToThirdCountry' constraint is violated on 'privacyModel.impl.PolicyStatementImpl@7707cd05{model/bankTest.xmi#//@policyStatements.2}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@1fc93e75{model/bankTest.xmi#/}
+Validation failed with errors:
+The 'SubjectShouldBeNotifiedAboutTransferToThirdCountry' constraint is violated on 'privacyModel.impl.PolicyStatementImpl@2f2f6aaa{model/bankTest.xmi#//@policyStatements.2}'
+The 'SubjectShouldBeNotifiedAboutExistingComplaintForRectification' constraint is violated on 'privacyModel.impl.ComplaintImpl@182c3b79{model/bankTest.xmi#//@allComplaints.0}'
+The 'RectificationShouldBeExecutedAsSoonAsPossible' constraint is violated on 'privacyModel.impl.ComplaintImpl@182c3b79{model/bankTest.xmi#//@allComplaints.0}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@2687f5d6{model/bankTest.xmi#/}
+Validation failed with errors:
+The 'SubjectShouldBeNotifiedAboutTransferToThirdCountry' constraint is violated on 'privacyModel.impl.PolicyStatementImpl@67b0c9e9{model/bankTest.xmi#//@policyStatements.2}'
+The 'RectificationShouldBeExecutedAsSoonAsPossible' constraint is violated on 'privacyModel.impl.ComplaintImpl@5700542{model/bankTest.xmi#//@allComplaints.0}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@31fd84ba{model/bankTest.xmi#/}
+Validation failed with errors:
+The 'SubjectShouldBeNotifiedAboutTransferToThirdCountry' constraint is violated on 'privacyModel.impl.PolicyStatementImpl@54bfda15{model/bankTest.xmi#//@policyStatements.2}'
+The 'SubjectShouldBeNotifiedAboutExecutedRectification' constraint is violated on 'privacyModel.impl.PolicyStatementImpl@70137569{model/bankTest.xmi#//@policyStatements.5}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@4d45dc4d{model/bankTest.xmi#/}
+Validation failed with errors:
+The 'SubjectShouldBeNotifiedAboutTransferToThirdCountry' constraint is violated on 'privacyModel.impl.PolicyStatementImpl@1ac9d237{model/bankTest.xmi#//@policyStatements.2}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@3433da8f{model/bankTest.xmi#/}
+Validation failed with errors:
+The 'SubjectShouldBeNotifiedAboutTransferToThirdCountry' constraint is violated on 'privacyModel.impl.PolicyStatementImpl@699b37d4{model/bankTest.xmi#//@policyStatements.2}'
+The 'SubjectShouldBeNotifiedAboutExistingComplaintForErasure' constraint is violated on 'privacyModel.impl.ComplaintImpl@6d642c00{model/bankTest.xmi#//@allComplaints.1}'
+The 'ErasureShouldBeExecutedAsSoonAsPossible' constraint is violated on 'privacyModel.impl.ComplaintImpl@6d642c00{model/bankTest.xmi#//@allComplaints.1}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@e9b3a77{model/bankTest.xmi#/}
+Validation failed with errors:
+The 'SubjectShouldBeNotifiedAboutTransferToThirdCountry' constraint is violated on 'privacyModel.impl.PolicyStatementImpl@54d6c1e6{model/bankTest.xmi#//@policyStatements.2}'
+The 'ErasureShouldBeExecutedAsSoonAsPossible' constraint is violated on 'privacyModel.impl.ComplaintImpl@f96ee33{model/bankTest.xmi#//@allComplaints.1}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@6ba06b63{model/bankTest.xmi#/}
+Validation failed with errors:
+The 'SubjectShouldBeNotifiedAboutTransferToThirdCountry' constraint is violated on 'privacyModel.impl.PolicyStatementImpl@2d5edbad{model/bankTest.xmi#//@policyStatements.2}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@12643e97{model/bankTest.xmi#/}
+Validation failed with errors:
+The 'SubjectShouldBeNotifiedAboutTransferToThirdCountry' constraint is violated on 'privacyModel.impl.PolicyStatementImpl@2bdb0d42{model/bankTest.xmi#//@policyStatements.2}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@1bac51bd{model/bankTest.xmi#/}
+Validation failed with errors:
+The 'SubjectShouldBeNotifiedAboutTransferToThirdCountry' constraint is violated on 'privacyModel.impl.PolicyStatementImpl@18530255{model/bankTest.xmi#//@policyStatements.2}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@6e3516c7{model/bankTest.xmi#/}
+Validation failed with errors:
+The 'SubjectShouldBeNotifiedAboutTransferToThirdCountry' constraint is violated on 'privacyModel.impl.PolicyStatementImpl@5ac1028{model/bankTest.xmi#//@policyStatements.2}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@58bc23f3{model/bankTest.xmi#/}
+Validation failed with errors:
+The 'SubjectShouldBeNotifiedAboutTransferToThirdCountry' constraint is violated on 'privacyModel.impl.PolicyStatementImpl@168dc9c3{model/bankTest.xmi#//@policyStatements.2}'
+The 'StopProcessingShouldBeExecutedAsSoonAsPossible' constraint is violated on 'privacyModel.impl.ComplaintImpl@6f0c3da{model/bankTest.xmi#//@allComplaints.2}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@15273ae8{model/bankTest.xmi#/}
+Validation failed with errors:
+The 'SubjectShouldBeNotifiedAboutTransferToThirdCountry' constraint is violated on 'privacyModel.impl.PolicyStatementImpl@6fe2da0c{model/bankTest.xmi#//@policyStatements.2}'
+The 'SubjectShouldBeNotifiedAboutStopProcessing' constraint is violated on 'privacyModel.impl.PolicyStatementImpl@14a28980{model/bankTest.xmi#//@policyStatements.8}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@5665b26f{model/bankTest.xmi#/}
+Validation failed with errors:
+The 'SubjectShouldBeNotifiedAboutTransferToThirdCountry' constraint is violated on 'privacyModel.impl.PolicyStatementImpl@1c582875{model/bankTest.xmi#//@policyStatements.2}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@1d983b15{model/bankTest.xmi#/}
+Validation failed with errors:
+The 'SubjectShouldBeNotifiedAboutTransferToThirdCountry' constraint is violated on 'privacyModel.impl.PolicyStatementImpl@a0361cb{model/bankTest.xmi#//@policyStatements.2}'
+The 'RestrictionShouldBeExecutedAsSoonAsPossible' constraint is violated on 'privacyModel.impl.ComplaintImpl@925fa0a{model/bankTest.xmi#//@allComplaints.3}'
+The 'RecipientsShouldBeNotifiedAboutRestriction' constraint is violated on 'privacyModel.impl.ComplaintImpl@925fa0a{model/bankTest.xmi#//@allComplaints.3}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@60f9d3e1{model/bankTest.xmi#/}
+Validation failed with errors:
+The 'SubjectShouldBeNotifiedAboutTransferToThirdCountry' constraint is violated on 'privacyModel.impl.PolicyStatementImpl@794e544b{model/bankTest.xmi#//@policyStatements.2}'
+The 'RecipientsShouldBeNotifiedAboutRestriction' constraint is violated on 'privacyModel.impl.ComplaintImpl@7fa817ba{model/bankTest.xmi#//@allComplaints.3}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@56a11071{model/bankTest.xmi#/}
+Validation failed with errors:
+The 'SubjectShouldBeNotifiedAboutTransferToThirdCountry' constraint is violated on 'privacyModel.impl.PolicyStatementImpl@6c035744{model/bankTest.xmi#//@policyStatements.2}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@689719ee{model/bankTest.xmi#/}
+Validation failed with errors:
+The 'SubjectShouldBeNotifiedAboutTransferToThirdCountry' constraint is violated on 'privacyModel.impl.PolicyStatementImpl@20c14c38{model/bankTest.xmi#//@policyStatements.2}'
+The 'SubjectShouldBeNotifiedAboutExecutedRectification' constraint is violated on 'privacyModel.impl.PolicyStatementImpl@5749147e{model/bankTest.xmi#//@policyStatements.10}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@6acb0d0d{model/bankTest.xmi#/}
+Validation failed with errors:
+The 'SubjectShouldBeNotifiedAboutTransferToThirdCountry' constraint is violated on 'privacyModel.impl.PolicyStatementImpl@51392536{model/bankTest.xmi#//@policyStatements.2}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@54d6130{model/bankTest.xmi#/}
+Validation failed with errors:
+The 'SubjectShouldBeNotifiedAboutTransferToThirdCountry' constraint is violated on 'privacyModel.impl.PolicyStatementImpl@17675c2f{model/bankTest.xmi#//@policyStatements.2}'
+The 'SubjectShouldBeNotifiedBeforeLiftingRestriction' constraint is violated on 'privacyModel.impl.PolicyStatementImpl@4c2aa4db{model/bankTest.xmi#//@policyStatements.11}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@a69acde{model/bankTest.xmi#/}
+Validation failed with errors:
+The 'SubjectShouldBeNotifiedAboutTransferToThirdCountry' constraint is violated on 'privacyModel.impl.PolicyStatementImpl@47602d8{model/bankTest.xmi#//@policyStatements.2}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@717a02a2{model/bankTest.xmi#/}
+Validation failed with errors:
+The 'SubjectShouldBeNotifiedAboutTransferToThirdCountry' constraint is violated on 'privacyModel.impl.PolicyStatementImpl@3384002c{model/bankTest.xmi#//@policyStatements.2}'
+The 'ConsentWithdrawalShouldBeExecutedAsSoonAsPossible' constraint is violated on 'privacyModel.impl.ComplaintImpl@59c81e46{model/bankTest.xmi#//@allComplaints.4}'
+The 'DataShouldBeErasedAfterConsentWithdrawal' constraint is violated on 'privacyModel.impl.ComplaintImpl@59c81e46{model/bankTest.xmi#//@allComplaints.4}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@48cd313{model/bankTest.xmi#/}
+Validation failed with errors:
+The 'SubjectShouldBeNotifiedAboutTransferToThirdCountry' constraint is violated on 'privacyModel.impl.PolicyStatementImpl@1b290d9a{model/bankTest.xmi#//@policyStatements.2}'
+The 'ConsentWithdrawalShouldBeExecutedAsSoonAsPossible' constraint is violated on 'privacyModel.impl.ComplaintImpl@4dc9e3ea{model/bankTest.xmi#//@allComplaints.4}'
+The 'DataShouldBeErasedAfterConsentWithdrawal' constraint is violated on 'privacyModel.impl.ComplaintImpl@4dc9e3ea{model/bankTest.xmi#//@allComplaints.4}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@347749f2{model/bankTest.xmi#/}
+Validation failed with errors:
+The 'SubjectShouldBeNotifiedAboutTransferToThirdCountry' constraint is violated on 'privacyModel.impl.PolicyStatementImpl@7643c76{model/bankTest.xmi#//@policyStatements.2}'
+The 'DataShouldBeErasedAfterConsentWithdrawal' constraint is violated on 'privacyModel.impl.ComplaintImpl@6943732d{model/bankTest.xmi#//@allComplaints.4}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@7dcadb11{model/bankTest.xmi#/}
+Validation failed with errors:
+The 'SubjectShouldBeNotifiedAboutTransferToThirdCountry' constraint is violated on 'privacyModel.impl.PolicyStatementImpl@e79a675{model/bankTest.xmi#//@policyStatements.2}'
+The 'DataShouldBeErasedAfterConsentWithdrawal' constraint is violated on 'privacyModel.impl.ComplaintImpl@1c35bf43{model/bankTest.xmi#//@allComplaints.4}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@4eb45bfd{model/bankTest.xmi#/}
+Validation failed with errors:
+The 'SubjectShouldBeNotifiedAboutTransferToThirdCountry' constraint is violated on 'privacyModel.impl.PolicyStatementImpl@4a8d149{model/bankTest.xmi#//@policyStatements.2}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@6cca0ca9{model/bankTest.xmi#/}
+Validation failed with errors:
+The 'SubjectShouldBeNotifiedAboutTransferToThirdCountry' constraint is violated on 'privacyModel.impl.PolicyStatementImpl@11199b67{model/bankTest.xmi#//@policyStatements.2}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@8d6ad8e{model/bankTest.xmi#/}
+Validation failed with errors:
+The 'SubjectShouldBeNotifiedAboutTransferToThirdCountry' constraint is violated on 'privacyModel.impl.PolicyStatementImpl@77ee057b{model/bankTest.xmi#//@policyStatements.2}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@678657a7{model/bankTest.xmi#/}
+Validation failed with errors:
+The 'SubjectShouldBeNotifiedAboutTransferToThirdCountry' constraint is violated on 'privacyModel.impl.PolicyStatementImpl@29328d92{model/bankTest.xmi#//@policyStatements.2}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@672b0f0a{model/bankTest.xmi#/}
+Validation failed with errors:
+The 'SubjectShouldBeNotifiedAboutTransferToThirdCountry' constraint is violated on 'privacyModel.impl.PolicyStatementImpl@6793247f{model/bankTest.xmi#//@policyStatements.2}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@49a72dd5{model/bankTest.xmi#/}
+Validation failed with errors:
+The 'SubjectShouldBeNotifiedAboutTransferToThirdCountry' constraint is violated on 'privacyModel.impl.PolicyStatementImpl@68ca62bb{model/bankTest.xmi#//@policyStatements.2}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@6a0f2971{model/bankTest.xmi#/}
+Validation failed with errors:
+The 'SubjectShouldBeNotifiedAboutTransferToThirdCountry' constraint is violated on 'privacyModel.impl.PolicyStatementImpl@3e8df7ca{model/bankTest.xmi#//@policyStatements.2}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@61a7c3a7{model/bankTest.xmi#/}
+Validation failed with errors:
+The 'SubjectShouldBeNotifiedAboutTransferToThirdCountry' constraint is violated on 'privacyModel.impl.PolicyStatementImpl@15a33d80{model/bankTest.xmi#//@policyStatements.2}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@1aa1c691{model/bankTest.xmi#/}
+Validation failed with errors:
+The 'SubjectShouldBeNotifiedAboutTransferToThirdCountry' constraint is violated on 'privacyModel.impl.PolicyStatementImpl@68be0478{model/bankTest.xmi#//@policyStatements.2}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@393d64d2{model/bankTest.xmi#/}
+Validation failed with errors:
+The 'SubjectShouldBeNotifiedAboutTransferToThirdCountry' constraint is violated on 'privacyModel.impl.PolicyStatementImpl@4023063f{model/bankTest.xmi#//@policyStatements.2}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@e5d4db4{model/bankTest.xmi#/}
+Validation failed with errors:
+The 'SubjectShouldBeNotifiedAboutTransferToThirdCountry' constraint is violated on 'privacyModel.impl.PolicyStatementImpl@4875109e{model/bankTest.xmi#//@policyStatements.2}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@7dff5404{model/bankTest.xmi#/}
+Validation failed with errors:
+The 'SubjectShouldBeNotifiedAboutTransferToThirdCountry' constraint is violated on 'privacyModel.impl.PolicyStatementImpl@4fc178ae{model/bankTest.xmi#//@policyStatements.2}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@252e2e16{model/bankTest.xmi#/}
+Validation failed with errors:
+The 'SubjectShouldBeNotifiedAboutTransferToThirdCountry' constraint is violated on 'privacyModel.impl.PolicyStatementImpl@7cf7583d{model/bankTest.xmi#//@policyStatements.2}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@74692671{model/bankTest.xmi#/}
+Validation failed with errors:
+The 'SubjectShouldBeNotifiedAboutTransferToThirdCountry' constraint is violated on 'privacyModel.impl.PolicyStatementImpl@68a2b38e{model/bankTest.xmi#//@policyStatements.2}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@405dfba3{model/bankTest.xmi#/}
+Validation failed with errors:
+The 'SubjectShouldBeNotifiedAboutTransferToThirdCountry' constraint is violated on 'privacyModel.impl.PolicyStatementImpl@596499fd{model/bankTest.xmi#//@policyStatements.2}'
+End

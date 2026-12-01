@@ -1,0 +1,52 @@
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@118102ee{model/bankTest.xmi#/}
+Validation failed with errors:
+The required feature 'name' of 'privacyModel.impl.PrivacyPolicyImpl@118102ee{model/bankTest.xmi#/}' must be set
+The required feature 'owner' of 'privacyModel.impl.PrivacyPolicyImpl@118102ee{model/bankTest.xmi#/}' must be set
+The 'OwnerShouldHaveDefinedInhabits' constraint is violated on 'privacyModel.impl.PrivacyPolicyImpl@118102ee{model/bankTest.xmi#/}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@521ba38f{model/bankTest.xmi#/}
+Validation failed with errors:
+The required feature 'owner' of 'privacyModel.impl.PrivacyPolicyImpl@521ba38f{model/bankTest.xmi#/}' must be set
+The 'OwnerShouldHaveDefinedInhabits' constraint is violated on 'privacyModel.impl.PrivacyPolicyImpl@521ba38f{model/bankTest.xmi#/}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@15186ce0{model/bankTest.xmi#/}
+Validation failed with errors:
+The required feature 'owner' of 'privacyModel.impl.PrivacyPolicyImpl@15186ce0{model/bankTest.xmi#/}' must be set
+The 'OwnerShouldHaveDefinedInhabits' constraint is violated on 'privacyModel.impl.PrivacyPolicyImpl@15186ce0{model/bankTest.xmi#/}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@75dd0f94{model/bankTest.xmi#/}
+Validation failed with errors:
+The required feature 'owner' of 'privacyModel.impl.PrivacyPolicyImpl@75dd0f94{model/bankTest.xmi#/}' must be set
+The 'OwnerShouldHaveDefinedInhabits' constraint is violated on 'privacyModel.impl.PrivacyPolicyImpl@75dd0f94{model/bankTest.xmi#/}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@249b54af{model/bankTest.xmi#/}
+Validation failed with errors:
+The required feature 'owner' of 'privacyModel.impl.PrivacyPolicyImpl@249b54af{model/bankTest.xmi#/}' must be set
+The 'OwnerShouldHaveDefinedInhabits' constraint is violated on 'privacyModel.impl.PrivacyPolicyImpl@249b54af{model/bankTest.xmi#/}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@148ab138{model/bankTest.xmi#/}
+Validation failed with errors:
+The required feature 'owner' of 'privacyModel.impl.PrivacyPolicyImpl@148ab138{model/bankTest.xmi#/}' must be set
+The 'OwnerShouldHaveDefinedInhabits' constraint is violated on 'privacyModel.impl.PrivacyPolicyImpl@148ab138{model/bankTest.xmi#/}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@1fc1c7e{model/bankTest.xmi#/}
+Validation failed with errors:
+The required feature 'owner' of 'privacyModel.impl.PrivacyPolicyImpl@1fc1c7e{model/bankTest.xmi#/}' must be set
+The 'OwnerShouldHaveDefinedInhabits' constraint is violated on 'privacyModel.impl.PrivacyPolicyImpl@1fc1c7e{model/bankTest.xmi#/}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@213835b6{model/bankTest.xmi#/}
+Validation failed with errors:
+The required feature 'owner' of 'privacyModel.impl.PrivacyPolicyImpl@213835b6{model/bankTest.xmi#/}' must be set
+The 'OwnerShouldHaveDefinedInhabits' constraint is violated on 'privacyModel.impl.PrivacyPolicyImpl@213835b6{model/bankTest.xmi#/}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@df7d1d4{model/bankTest.xmi#/}
+Validation failed with errors:
+The required feature 'owner' of 'privacyModel.impl.PrivacyPolicyImpl@df7d1d4{model/bankTest.xmi#/}' must be set
+The 'OwnerShouldHaveDefinedInhabits' constraint is violated on 'privacyModel.impl.PrivacyPolicyImpl@df7d1d4{model/bankTest.xmi#/}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@70884875{model/bankTest.xmi#/}
+Validation failed with errors:
+The required feature 'owner' of 'privacyModel.impl.PrivacyPolicyImpl@70884875{model/bankTest.xmi#/}' must be set
+The 'OwnerShouldHaveDefinedInhabits' constraint is violated on 'privacyModel.impl.PrivacyPolicyImpl@70884875{model/bankTest.xmi#/}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@6ac756b{model/bankTest.xmi#/}
+Validation failed with errors:
+The required feature 'owner' of 'privacyModel.impl.PrivacyPolicyImpl@6ac756b{model/bankTest.xmi#/}' must be set
+The 'OwnerShouldHaveDefinedInhabits' constraint is violated on 'privacyModel.impl.PrivacyPolicyImpl@6ac756b{model/bankTest.xmi#/}'
+Diagnosis of privacyModel.impl.PrivacyPolicyImpl@2404abe2{model/bankTest.xmi#/}
+Validation failed with errors:
+The required feature 'owner' of 'privacyModel.impl.PrivacyPolicyImpl@2404abe2{model/bankTest.xmi#/}' must be set
+The 'OwnerShouldHaveDefinedInhabits' constraint is violated on 'privacyModel.impl.PrivacyPolicyImpl@2404abe2{model/bankTest.xmi#/}'
+There is no principal with id Ned - bank
+There is no principal with id Patti - bank
+End

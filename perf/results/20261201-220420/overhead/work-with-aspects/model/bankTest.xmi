@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="ASCII"?>
+<privacyModel:PrivacyPolicy xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:privacyModel="http://privacymodel" name="Bank example" owner="//@allPrincipals.0">
+  <policyStatements name="Open account for Eve" who="//@allPrincipals.1" whose="//@allPrincipals.3" whom="//@allPrincipals.0">
+    <when xsi:type="privacyModel:TimeStatement" preposition="at" dateTime="2026-12-01T23:16:56.392+0100"/>
+    <why processingReason="OutOfScope" processingReasonSubtype="PersonalActivity"/>
+    <what datas="//@allSharedPrivacyData.0 //@allSharedPrivacyData.3 //@allSharedPrivacyData.1 //@allSharedPrivacyData.2">
+      <actions>Store</actions>
+      <actions>Collecting</actions>
+    </what>
+    <how consent="//@allConsents.0"/>
+  </policyStatements>
+  <policyStatements name="Check account for Eve" who="//@allPrincipals.1" whose="//@allPrincipals.3">
+    <when xsi:type="privacyModel:TimeStatement" preposition="at" dateTime="2026-12-01T23:16:58.373+0100"/>
+    <why processingReason="OutOfScope" processingReasonSubtype="PersonalActivity" details=""/>
+    <what datas="//@allSharedPrivacyData.1">
+      <actions>Access</actions>
+    </what>
+  </policyStatements>
+  <policyStatements name="Transfer account for Eve" who="//@allPrincipals.1" whose="//@allPrincipals.3" whom="//@allPrincipals.4">
+    <when xsi:type="privacyModel:TimeInterval">
+      <start dateTime="2026-12-01T23:16:58.624+0100"/>
+      <end preposition="to" dateTime="2034-04-25T00:00:00.000+0200"/>
+    </when>
+    <why processingReason="OutOfScope" processingReasonSubtype="PersonalActivity" details=""/>
+    <what datas="//@allSharedPrivacyData.0 //@allSharedPrivacyData.3 //@allSharedPrivacyData.1 //@allSharedPrivacyData.2">
+      <actions>Transfer</actions>
+      <actions>DataPortability</actions>
+    </what>
+    <how documents="//@allDocuments.0" consent="//@allConsents.0"/>
+    <where source="//@locations.5" destination="//@locations.3"/>
+  </policyStatements>
+  <policyStatements name="Open account for Alice" who="//@allPrincipals.1" whose="//@allPrincipals.6" whom="//@allPrincipals.0">
+    <when xsi:type="privacyModel:TimeStatement" preposition="at" dateTime="2026-12-01T23:16:59.501+0100"/>
+    <why processingReason="OutOfScope" processingReasonSubtype="PersonalActivity" details=""/>
+    <what datas="//@allSharedPrivacyData.0 //@allSharedPrivacyData.3 //@allSharedPrivacyData.1 //@allSharedPrivacyData.2">
+      <actions>Store</actions>
+      <actions>Collecting</actions>
+    </what>
+    <how documents="//@allDocuments.1" consent="//@allConsents.1"/>
+  </policyStatements>
+  <policyStatements name="Check account for Alice" who="//@allPrincipals.1" whose="//@allPrincipals.6">
+    <when xsi:type="privacyModel:TimeStatement" preposition="at" dateTime="2026-12-01T23:16:59.559+0100"/>
+    <why processingReason="OutOfScope" processingReasonSubtype="PersonalActivity" details=""/>
+    <what datas="//@allSharedPrivacyData.1">
+      <actions>Access</actions>
+    </what>
+  </policyStatements>
+  <policyStatements name="Data rectification for Alice" who="//@allPrincipals.1" whose="//@allPrincipals.6" causedBy="//@allComplaints.0">
+    <when xsi:type="privacyModel:TimeStatement" preposition="at" dateTime="2026-12-01T23:17:00.267+0100"/>
+    <why processingReason="OutOfScope" processingReasonSubtype="PersonalActivity" details=""/>
+    <what datas="//@allSharedPrivacyData.3">
+      <actions>Rectification</actions>
+    </what>
+  </policyStatements>
+  <policyStatements name="Open account for John" who="//@allPrincipals.1" whose="//@allPrincipals.5" whom="//@allPrincipals.0">
+    <when xsi:type="privacyModel:TimeStatement" preposition="at" dateTime="2026-12-01T23:17:00.773+0100"/>
+    <why processingReason="OutOfScope" processingReasonSubtype="PersonalActivity">
+      <subPurposes processingReason="Marketing" details="test"/>
+    </why>
+    <what datas="//@allSharedPrivacyData.0 //@allSharedPrivacyData.3 //@allSharedPrivacyData.1 //@allSharedPrivacyData.2">
+      <actions>Store</actions>
+      <actions>Collecting</actions>
+    </what>
+    <how consent="//@allConsents.2"/>
+  </policyStatements>
+  <policyStatements name="Email sending for new credit card to John" who="//@allPrincipals.2" whose="//@allPrincipals.5">
+    <when xsi:type="privacyModel:TimeStatement" preposition="at" dateTime="2026-12-01T23:17:00.852+0100"/>
+    <why processingReason="Marketing" details="test"/>
+    <what datas="//@allSharedPrivacyData.3">
+      <actions>Access</actions>
+    </what>
+  </policyStatements>
+  <policyStatements name="Stop sending mails to John" who="//@allPrincipals.2" whose="//@allPrincipals.5" causedBy="//@allComplaints.2">
+    <when xsi:type="privacyModel:TimeStatement" preposition="at" dateTime="2026-12-01T23:17:01.065+0100"/>
+    <why processingReason="StopProcessing" details=""/>
+    <what datas="//@allSharedPrivacyData.3">
+      <actions>StopProcessing</actions>
+    </what>
+  </policyStatements>
+  <policyStatements name="Restrict processing of email for John" who="//@allPrincipals.1" whose="//@allPrincipals.5" causedBy="//@allComplaints.3">
+    <when xsi:type="privacyModel:TimeStatement" preposition="at" dateTime="2026-12-01T23:17:01.367+0100"/>
+    <why processingReason="OutOfScope" processingReasonSubtype="PersonalActivity" details=""/>
+    <what datas="//@allSharedPrivacyData.3">
+      <actions>RestrictProcessing</actions>
+    </what>
+  </policyStatements>
+  <policyStatements name="Data rectification for John" who="//@allPrincipals.1" whose="//@allPrincipals.5" causedBy="//@allComplaints.3">
+    <when xsi:type="privacyModel:TimeStatement" preposition="at" dateTime="2026-12-01T23:17:01.555+0100"/>
+    <why processingReason="OutOfScope" processingReasonSubtype="PersonalActivity" details=""/>
+    <what datas="//@allSharedPrivacyData.3">
+      <actions>Rectification</actions>
+    </what>
+  </policyStatements>
+  <policyStatements name="Lift restriction of email for John" who="//@allPrincipals.1" whose="//@allPrincipals.5" causedBy="//@allComplaints.3">
+    <when xsi:type="privacyModel:TimeStatement" preposition="at" dateTime="2026-12-01T23:17:01.762+0100"/>
+    <why processingReason="OutOfScope" processingReasonSubtype="PersonalActivity" details=""/>
+    <what datas="//@allSharedPrivacyData.3">
+      <actions>LiftRestriction</actions>
+    </what>
+  </policyStatements>
+  <policyStatements name="Stop processing for John" who="//@allPrincipals.1" whose="//@allPrincipals.5" causedBy="//@allComplaints.4">
+    <when xsi:type="privacyModel:TimeStatement" preposition="at" dateTime="2026-12-01T23:17:02.231+0100"/>
+    <why processingReason="StopProcessing" details=""/>
+    <what datas="//@allSharedPrivacyData.0 //@allSharedPrivacyData.3 //@allSharedPrivacyData.1 //@allSharedPrivacyData.2">
+      <actions>StopProcessing</actions>
+    </what>
+  </policyStatements>
+  <policyStatements name="Erasure of account data for John" who="//@allPrincipals.1" whose="//@allPrincipals.5">
+    <when xsi:type="privacyModel:TimeStatement" preposition="at" dateTime="2026-12-01T23:17:02.455+0100"/>
+    <why processingReason="OutOfScope" processingReasonSubtype="PersonalActivity"/>
+    <what datas="//@allSharedPrivacyData.0 //@allSharedPrivacyData.3 //@allSharedPrivacyData.1 //@allSharedPrivacyData.2">
+      <actions>Erasure</actions>
+    </what>
+  </policyStatements>
+  <policyStatements name="Open account for Bob" who="//@allPrincipals.2" whose="//@allPrincipals.7" whom="//@allPrincipals.0">
+    <when xsi:type="privacyModel:TimeStatement" preposition="at" dateTime="2026-12-01T23:17:02.802+0100"/>
+    <why processingReason="OutOfScope" processingReasonSubtype="PersonalActivity" details=""/>
+    <what datas="//@allSharedPrivacyData.0 //@allSharedPrivacyData.3 //@allSharedPrivacyData.1 //@allSharedPrivacyData.2">
+      <actions>Store</actions>
+      <actions>Collecting</actions>
+    </what>
+    <how consent="//@allConsents.3"/>
+  </policyStatements>
+  <policyStatements name="Police investigation for Bob" who="//@allPrincipals.0" whose="//@allPrincipals.7" whom="//@allPrincipals.8">
+    <when xsi:type="privacyModel:TimeInterval">
+      <start dateTime="2026-12-01T23:17:03.303+0100"/>
+      <end preposition="to" dateTime="2030-04-25T00:00:00.000+0200"/>
+    </when>
+    <why processingReason="PublicInterest" processingReasonSubtype="Investigation"/>
+    <what datas="//@allSharedPrivacyData.0 //@allSharedPrivacyData.3 //@allSharedPrivacyData.1 //@allSharedPrivacyData.2">
+      <actions>Access</actions>
+    </what>
+    <how documents="//@allDocuments.2"/>
+  </policyStatements>
+  <policyStatements name="Credit check for Carol" who="//@allPrincipals.1" whose="//@allPrincipals.10">
+    <when xsi:type="privacyModel:TimeStatement" preposition="at" dateTime="2026-12-01T23:17:03.846+0100"/>
+    <why processingReason="LegalObligation" details="Creditworthiness assessment"/>
+    <what datas="//@allSharedPrivacyData.4">
+      <actions>Store</actions>
+      <actions>Collecting</actions>
+    </what>
+    <how documents="//@allDocuments.3"/>
+  </policyStatements>
+  <policyStatements name="Grant loan for Carol" who="//@allPrincipals.1" whose="//@allPrincipals.10" whom="//@allPrincipals.0">
+    <when xsi:type="privacyModel:TimeStatement" preposition="at" dateTime="2026-12-01T23:17:04.272+0100"/>
+    <why processingReason="ContractPerformance" details="Loan agreement"/>
+    <what datas="//@allSharedPrivacyData.0 //@allSharedPrivacyData.1">
+      <actions>Store</actions>
+      <actions>Collecting</actions>
+    </what>
+    <how contract="//@allContracts.0"/>
+  </policyStatements>
+  <allPrincipals name="Green bank" subPrincipals="//@allPrincipals.1 //@allPrincipals.2" inhabits="//@locations.5"/>
+  <allPrincipals name="Ned - bank" type="NaturalPerson" age="30"/>
+  <allPrincipals name="Patti - bank" type="NaturalPerson" age="30"/>
+  <allPrincipals name="Eve" type="NaturalPerson" scope="Out" age="16"/>
+  <allPrincipals name="Novi Sad bank" scope="Out"/>
+  <allPrincipals name="John" type="NaturalPerson" scope="Out" age="16"/>
+  <allPrincipals name="Alice" type="NaturalPerson" scope="Out" responsiblePersons="//@allPrincipals.5" birthdate="2010-04-10T00:00:00.000+0200" age="16"/>
+  <allPrincipals name="Bob" type="NaturalPerson" scope="Out" age="16"/>
+  <allPrincipals name="Police" scope="Out"/>
+  <allPrincipals name="Budapest court" scope="Out"/>
+  <allPrincipals name="Carol" type="NaturalPerson" scope="Out" age="16"/>
+  <allPrincipals name="Hungarian Parliament" scope="Out"/>
+  <locations name="USA" type="Country" subLocations="//@locations.1" legalAgeLimit="21"/>
+  <locations name="NYC" type="Region" legalAgeLimit="21"/>
+  <locations name="Serbia" type="Country" subLocations="//@locations.3" legalAgeLimit="18"/>
+  <locations name="Novi Sad" type="Region"/>
+  <locations name="Hungary" isEUMember="true" type="Country" subLocations="//@locations.5"/>
+  <locations name="Budapest" type="Region"/>
+  <defaultProtectionControls>OriginalData</defaultProtectionControls>
+  <configurationManager>
+    <dataSources>PubliclyAccessibleSources</dataSources>
+    <dataSources>Identity document</dataSources>
+    <dataSources>Internal</dataSources>
+    <dataSources>Credit bureau</dataSources>
+    <protectionControlMethods>OriginalData</protectionControlMethods>
+    <protectionControlMethods>Pseudonymisation</protectionControlMethods>
+    <protectionControlMethods>Encryption</protectionControlMethods>
+  </configurationManager>
+  <allDatas name="name"/>
+  <allDatas name="account number"/>
+  <allDatas name="identity number" type="Biometric"/>
+  <allDatas name="email"/>
+  <allDatas name="credit history"/>
+  <allComplaints name="Rectification of email" who="//@allPrincipals.6" when="2026-12-01T23:16:59.644+0100" reason="Change email" responseDeadline="2027-01-01T23:16:59.644+0100">
+    <action xsi:type="privacyModel:ComplaintBasedOnData" subject="//@allDatas.3" type="Rectification"/>
+  </allComplaints>
+  <allComplaints name="Erasure of email - Alice" who="//@allPrincipals.6" when="2026-12-01T23:17:00.436+0100" reason="-" responseDeadline="2027-01-01T23:17:00.436+0100">
+    <action xsi:type="privacyModel:ComplaintBasedOnData" denialReason="//@allDenials.0" subject="//@allDatas.3"/>
+  </allComplaints>
+  <allComplaints name="Stop sending emails in marketing purpose" who="//@allPrincipals.5" when="2026-12-01T23:17:00.959+0100" reason="-" responseDeadline="2027-01-01T23:17:00.959+0100">
+    <action xsi:type="privacyModel:ComplaintBasedOnAction" statement="//@policyStatements.7"/>
+  </allComplaints>
+  <allComplaints name="Restriction of email - John" who="//@allPrincipals.5" when="2026-12-01T23:17:01.271+0100" reason="John contests the accuracy of his email" responseDeadline="2027-01-01T23:17:01.271+0100">
+    <action xsi:type="privacyModel:ComplaintBasedOnAction" statement="//@policyStatements.6" type="Restriction"/>
+  </allComplaints>
+  <allComplaints name="John consent withdrawal" who="//@allPrincipals.5" when="2026-12-01T23:17:02.010+0100" reason="Changing bank">
+    <action xsi:type="privacyModel:Withdraw" subject="//@allConsents.2"/>
+  </allComplaints>
+  <privacyPolicyHelper/>
+  <allDenials name="Erasure cannot be done - need parent persmission" when="2026-12-01T23:17:00.602+0100" approvedBy="//@allPrincipals.0" reason="Still processing" basedOnStatements="//@policyStatements.4"/>
+  <allConsents name="Eve consent" providedBy="//@allPrincipals.3" startDate="2026-12-01T23:16:56.324+0100" location="Novi Sad 1" description="Consent of Eve for opening an account"/>
+  <allConsents name="Alice consent" providedBy="//@allPrincipals.5" startDate="2026-12-01T23:16:59.403+0100" location="Novi Sad 1" description="Consent of John for opening an account for Alice"/>
+  <allConsents name="John consent" providedBy="//@allPrincipals.5" startDate="2026-12-01T23:17:00.692+0100" location="Novi Sad 1" description="Consent of John for opening an account and receiving marketing messages"/>
+  <allConsents name="Bob consent" providedBy="//@allPrincipals.7" startDate="2026-12-01T23:17:02.684+0100" location="Novi Sad 1" description="Consent of Bob for opening an account"/>
+  <allContracts name="Loan contract - Carol" providedBy="//@allPrincipals.10" startDate="2026-12-01T23:17:04.127+0100" location="Budapest" description="Loan contract between Green bank and Carol"/>
+  <allDocuments name="Transfer consent Eve" providedBy="//@allPrincipals.3" startDate="2026-12-01T23:16:58.570+0100" location="system" description="Transfer certificate for transferring the account of Eve to Serbia" documentType="TransferCertificate"/>
+  <allDocuments name="John-Alice child custody" providedBy="//@allPrincipals.5" startDate="2026-12-01T23:16:59.450+0100" location="System" description="Child custody of John over Alice"/>
+  <allDocuments name="Police investigation approval - Bob" providedBy="//@allPrincipals.9" startDate="2026-12-01T23:17:03.196+0100" location="-" description="Court approval for the police investigation of the account of Bob" documentType="CourtApproval"/>
+  <allDocuments name="Consumer credit act - creditworthiness assessment" providedBy="//@allPrincipals.11" startDate="2026-12-01T23:17:03.716+0100" location="Hungary" description="Legal obligation to assess creditworthiness before granting a loan" documentType="LegalProvision"/>
+  <notifications name="Notify Eve about transfer" type="ThirdPartyTransfer" notifiers="//@allPrincipals.0" receivers="//@allPrincipals.3" causedBy="//@policyStatements.2" when="2026-12-01T23:16:59.008+0100"/>
+  <notifications name="Notify Alice and Green bank about rectification" type="Rectification" notifiers="//@allPrincipals.0" receivers="//@allPrincipals.6 //@allPrincipals.0" causedBy="//@allComplaints.0" when="2026-12-01T23:17:00.200+0100"/>
+  <notifications name="Notify Alice about rectified email" type="ExecutedRectification" notifiers="//@allPrincipals.0" receivers="//@allPrincipals.6" causedBy="//@policyStatements.5" when="2026-12-01T23:17:00.360+0100"/>
+  <notifications name="Notify Alice and Green bank about erasure" notifiers="//@allPrincipals.0" receivers="//@allPrincipals.6 //@allPrincipals.0" causedBy="//@allComplaints.1" when="2026-12-01T23:17:00.510+0100"/>
+  <notifications name="Notify John about stop sending mails" type="StopProcessing" notifiers="//@allPrincipals.0" receivers="//@allPrincipals.5" causedBy="//@policyStatements.8" when="2026-12-01T23:17:01.158+0100"/>
+  <notifications name="Notify John and Patti about restriction" type="Restriction" notifiers="//@allPrincipals.0" receivers="//@allPrincipals.5 //@allPrincipals.2" causedBy="//@allComplaints.3" when="2026-12-01T23:17:01.459+0100"/>
+  <notifications name="Notify John about rectified email" type="ExecutedRectification" notifiers="//@allPrincipals.0" receivers="//@allPrincipals.5" causedBy="//@policyStatements.10" when="2026-12-01T23:17:01.650+0100"/>
+  <notifications name="Notify John about lifting restriction" type="RestrictionLifted" notifiers="//@allPrincipals.0" receivers="//@allPrincipals.5" causedBy="//@policyStatements.11" when="2026-12-01T23:17:01.762+0100"/>
+  <notifications name="Notify John and Ned about withdrawal" type="Withdraw" notifiers="//@allPrincipals.0" receivers="//@allPrincipals.5 //@allPrincipals.1" causedBy="//@allComplaints.4" when="2026-12-01T23:17:02.134+0100"/>
+  <notifications name="Notify John about stop processing" type="StopProcessing" notifiers="//@allPrincipals.0" receivers="//@allPrincipals.5" causedBy="//@policyStatements.12" when="2026-12-01T23:17:02.345+0100"/>
+  <notifications name="Notify Carol about collecting credit history" type="DataCollecting" notifiers="//@allPrincipals.0" receivers="//@allPrincipals.10" causedBy="//@policyStatements.16" when="2026-12-01T23:17:03.985+0100"/>
+  <allSharedPrivacyData name="name" privacydata="//@allDatas.0" dataSource="Identity document">
+    <additionalProtectionControls>Encryption</additionalProtectionControls>
+  </allSharedPrivacyData>
+  <allSharedPrivacyData name="account number" privacydata="//@allDatas.1"/>
+  <allSharedPrivacyData name="identity number" privacydata="//@allDatas.2" dataSource="Identity document">
+    <additionalProtectionControls>Encryption</additionalProtectionControls>
+  </allSharedPrivacyData>
+  <allSharedPrivacyData name="email" privacydata="//@allDatas.3"/>
+  <allSharedPrivacyData name="credit history" privacydata="//@allDatas.4" origin="ThirdParty" dataSource="Credit bureau"/>
+</privacyModel:PrivacyPolicy>
