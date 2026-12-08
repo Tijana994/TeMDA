@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="ASCII"?>
+<privacyModel:PrivacyPolicy xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:privacyModel="http://privacymodel" name="Bisis example" owner="//@allPrincipals.1">
+  <policyStatements name="com.ftninformatika.bisis.rest_service.controller.core.MemberController" who="//@allPrincipals.0" whose="//@allPrincipals.2" whom="//@allPrincipals.1">
+    <when xsi:type="privacyModel:TimeStatement" preposition="at" dateTime="2024-11-07T13:55:45.986+0100"/>
+    <why processingReason="OutOfScope" processingReasonSubtype="PersonalActivity">
+      <subPurposes processingReason="Marketing"/>
+    </why>
+    <what datas="//@allSharedPrivacyData.0 //@allSharedPrivacyData.1 //@allSharedPrivacyData.2 //@allSharedPrivacyData.4 //@allSharedPrivacyData.3 //@allSharedPrivacyData.5">
+      <actions>Store</actions>
+      <actions>Collecting</actions>
+    </what>
+    <how/>
+  </policyStatements>
+  <policyStatements name="adgader43t55" who="//@allPrincipals.1" whose="//@allPrincipals.2">
+    <when xsi:type="privacyModel:TimeStatement" preposition="at" dateTime="2024-11-08T13:44:06.388+0100"/>
+    <why processingReason="Marketing"/>
+    <what datas="//@allSharedPrivacyData.4">
+      <actions>Access</actions>
+    </what>
+  </policyStatements>
+  <allPrincipals name="admin@bgb" type="NaturalPerson" age="30"/>
+  <allPrincipals name="bgb" subPrincipals="//@allPrincipals.0" inhabits="//@locations.1"/>
+  <allPrincipals name="00100000001" type="NaturalPerson" scope="Out" age="18"/>
+  <locations name="Serbia" type="Country" subLocations="//@locations.1" legalAgeLimit="18"/>
+  <locations name="Beograd" type="Region" legalAgeLimit="18"/>
+  <defaultProtectionControls>OriginalData</defaultProtectionControls>
+  <configurationManager>
+    <dataSources>PubliclyAccessibleSources</dataSources>
+    <dataSources>Identity document</dataSources>
+    <dataSources>Internal</dataSources>
+    <protectionControlMethods>OriginalData</protectionControlMethods>
+    <protectionControlMethods>Encryption</protectionControlMethods>
+  </configurationManager>
+  <allDatas name="firstName"/>
+  <allDatas name="lastName"/>
+  <allDatas name="docNo"/>
+  <allDatas name="jmbg"/>
+  <allDatas name="email"/>
+  <allDatas name="gender" type="Genetic"/>
+  <privacyPolicyHelper/>
+  <allConsents name="Consent from00100000001" providedBy="//@allPrincipals.2" startDate="2024-11-07T13:44:06.388+0100" terminationDate="2025-11-07T13:44:06.388+0100" location="Biblioteka grada Beograda, Pult" format="Verbal"/>
+  <allSharedPrivacyData name="firstName" privacydata="//@allDatas.0" dataSource="Identity document"/>
+  <allSharedPrivacyData name="lastName" privacydata="//@allDatas.1" dataSource="Identity document"/>
+  <allSharedPrivacyData name="docNo" privacydata="//@allDatas.2" dataSource="Identity document"/>
+  <allSharedPrivacyData name="jmbg" privacydata="//@allDatas.3" dataSource="Identity document"/>
+  <allSharedPrivacyData name="email" privacydata="//@allDatas.4" dataSource="Internal"/>
+  <allSharedPrivacyData name="gender" privacydata="//@allDatas.5" dataSource="Internal"/>
+</privacyModel:PrivacyPolicy>

@@ -1,0 +1,6 @@
+Mutants: 63
+Group A: {detected=40}
+Group K: {no-alarm=7}
+Group B: {not-detected-as-expected=7}
+Group C: {no-alarm=9}
+Unexpected outcomes: 0

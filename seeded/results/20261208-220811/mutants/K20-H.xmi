@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="ASCII"?>
+<privacyModel:PrivacyPolicy xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:privacyModel="http://privacymodel" name="City hospital policy" owner="//@allPrincipals.0">
+  <policyStatements name="Open medical record 1" who="//@allPrincipals.2" whose="//@allPrincipals.4" whom="//@allPrincipals.0">
+    <when xsi:type="privacyModel:TimeStatement" dateTime="2020-10-25T01:00:00.000+0200"/>
+    <why processingReason="HealthCare"/>
+    <what datas="//@allSharedPrivacyData.0 //@allSharedPrivacyData.1">
+      <actions>Store</actions>
+      <actions>Collecting</actions>
+    </what>
+    <how consent="//@allConsents.0"/>
+  </policyStatements>
+  <policyStatements name="Medical examination 1" who="//@allPrincipals.1" whose="//@allPrincipals.4" whom="//@allPrincipals.0">
+    <when xsi:type="privacyModel:TimeStatement" dateTime="2020-10-25T01:00:00.000+0200"/>
+    <why processingReason="HealthCare"/>
+    <what datas="//@allSharedPrivacyData.0 //@allSharedPrivacyData.2">
+      <actions>Access</actions>
+      <actions>Store</actions>
+      <actions>Collecting</actions>
+    </what>
+    <how consent="//@allConsents.0"/>
+  </policyStatements>
+  <policyStatements name="Transfer 1" who="//@allPrincipals.0" whose="//@allPrincipals.4" whom="//@allPrincipals.5">
+    <when xsi:type="privacyModel:TimeStatement" preposition="at" dateTime="2020-10-26T00:00:00.000+0100"/>
+    <why processingReason="HealthCare"/>
+    <what datas="//@allSharedPrivacyData.0">
+      <actions>Transfer</actions>
+    </what>
+    <how consent="//@allConsents.0"/>
+    <where source="//@locations.1" destination="//@locations.3"/>
+  </policyStatements>
+  <policyStatements name="Open medical record for the child 1" who="//@allPrincipals.3" whose="//@allPrincipals.6" whom="//@allPrincipals.0">
+    <when xsi:type="privacyModel:TimeStatement" preposition="at" dateTime="2020-10-30T00:00:00.000+0100"/>
+    <why processingReason="HealthCare"/>
+    <what datas="//@allSharedPrivacyData.0 //@allSharedPrivacyData.1">
+      <actions>Store</actions>
+      <actions>Collecting</actions>
+    </what>
+    <how documents="//@allDocuments.0" consent="//@allConsents.1"/>
+  </policyStatements>
+  <policyStatements name="Medical examination for the child" who="//@allPrincipals.1" whose="//@allPrincipals.6" whom="//@allPrincipals.0">
+    <when xsi:type="privacyModel:TimeStatement" preposition="at" dateTime="2020-10-30T00:00:00.000+0100"/>
+    <why processingReason="HealthCare"/>
+    <what datas="//@allSharedPrivacyData.0 //@allSharedPrivacyData.1 //@allSharedPrivacyData.2">
+      <actions>Store</actions>
+      <actions>Access</actions>
+      <actions>Collecting</actions>
+    </what>
+    <how documents="//@allDocuments.0" consent="//@allConsents.1"/>
+  </policyStatements>
+  <policyStatements name="Open medical record 2" who="//@allPrincipals.3" whose="//@allPrincipals.8" whom="//@allPrincipals.0">
+    <when xsi:type="privacyModel:TimeStatement" dateTime="2020-10-31T00:00:00.000+0100"/>
+    <why processingReason="HealthCare"/>
+    <what datas="//@allSharedPrivacyData.0 //@allSharedPrivacyData.1">
+      <actions>Store</actions>
+      <actions>Collecting</actions>
+    </what>
+    <how consent="//@allConsents.2"/>
+  </policyStatements>
+  <policyStatements name="Medical examination 2" who="//@allPrincipals.1" whose="//@allPrincipals.8" whom="//@allPrincipals.0">
+    <when xsi:type="privacyModel:TimeStatement" preposition="at" dateTime="2020-11-01T00:00:00.000+0100"/>
+    <why processingReason="HealthCare"/>
+    <what datas="//@allSharedPrivacyData.0 //@allSharedPrivacyData.1 //@allSharedPrivacyData.2">
+      <actions>Store</actions>
+      <actions>Access</actions>
+      <actions>Collecting</actions>
+    </what>
+    <how consent="//@allConsents.2"/>
+  </policyStatements>
+  <policyStatements name="New disease report 1" who="//@allPrincipals.0" whose="//@allPrincipals.8" whom="//@allPrincipals.5">
+    <when xsi:type="privacyModel:TimeStatement" preposition="at" dateTime="2020-11-02T00:00:00.000+0100"/>
+    <why processingReason="PublicHealth"/>
+    <what datas="//@allSharedPrivacyData.0 //@allSharedPrivacyData.2">
+      <actions>Access</actions>
+    </what>
+  </policyStatements>
+  <allPrincipals name="City hospital" subPrincipals="//@allPrincipals.1 //@allPrincipals.2 //@allPrincipals.3" inhabits="//@locations.1"/>
+  <allPrincipals name="Doctor Tom" type="NaturalPerson" age="32"/>
+  <allPrincipals name="Nurse Bert" type="NaturalPerson" age="26"/>
+  <allPrincipals name="Nurse Trisha" type="NaturalPerson" age="35"/>
+  <allPrincipals name="Chloe" type="NaturalPerson" scope="Out" age="36"/>
+  <allPrincipals name="Florence hospital" scope="Out" inhabits="//@locations.2"/>
+  <allPrincipals name="Adam" type="NaturalPerson" scope="Out" responsiblePersons="//@allPrincipals.7" age="12"/>
+  <allPrincipals name="Sam" type="NaturalPerson" scope="Out" age="40"/>
+  <allPrincipals name="Henry" type="NaturalPerson" scope="Out" age="40"/>
+  <locations name="Italy" isEUMember="true" type="Country" subLocations="//@locations.1" legalAgeLimit="18"/>
+  <locations name="Milano" isEUMember="true" type="Region" legalAgeLimit="18"/>
+  <locations name="Florence" isEUMember="true"/>
+  <locations name="Serbia" type="Country" legalAgeLimit="18"/>
+  <defaultProtectionControls>Encryption</defaultProtectionControls>
+  <configurationManager>
+    <dataSources>PubliclyAccessibleSources</dataSources>
+    <dataSources>Identity document</dataSources>
+    <dataSources>Internal</dataSources>
+    <protectionControlMethods>OriginalData</protectionControlMethods>
+    <protectionControlMethods>Pseudonymisation</protectionControlMethods>
+    <protectionControlMethods>Encryption</protectionControlMethods>
+  </configurationManager>
+  <allDatas name="name"/>
+  <allDatas name="illness" type="Health"/>
+  <allDatas name="social number"/>
+  <privacyPolicyHelper/>
+  <allConsents name="Chloe consent" providedBy="//@allPrincipals.4" startDate="2020-10-25T01:00:00.000+0200" terminationDate="2025-10-25T01:00:00.000+0200" location="system"/>
+  <allConsents name="Sam consent" providedBy="//@allPrincipals.7" startDate="2020-10-30T00:00:00.000+0100" location="system"/>
+  <allConsents name="Henry consent" providedBy="//@allPrincipals.8" startDate="2020-10-30T00:00:00.000+0100" terminationDate="2025-10-30T00:00:00.000+0100" location="system"/>
+  <allDocuments name="Sam child custody" providedBy="//@allPrincipals.7" startDate="2020-10-30T00:00:00.000+0100" location="system"/>
+  <notifications name="Notify Chloe about transfer" type="ThirdPartyTransfer" notifiers="//@allPrincipals.0" receivers="//@allPrincipals.4" causedBy="//@policyStatements.2" when="2020-10-25T12:00:00.000+0100"/>
+  <allSharedPrivacyData name="name" privacydata="//@allDatas.0"/>
+  <allSharedPrivacyData name="social number" privacydata="//@allDatas.2"/>
+  <allSharedPrivacyData name="illness" privacydata="//@allDatas.1"/>
+</privacyModel:PrivacyPolicy>

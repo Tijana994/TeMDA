@@ -1,0 +1,7 @@
+Mutants: 63
+Group A: {detected=39, missed=1}
+Group K: {no-alarm=7}
+Group B: {not-detected-as-expected=7}
+Group C: {no-alarm=9}
+Unexpected outcomes: 1
+  A19-B (missed): Eve's data erased on request, the Novi Sad bank that received them not informed []
